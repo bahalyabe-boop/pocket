@@ -1,0 +1,13 @@
+# React frontend
+pocket-frontend/node_modules/
+pocket-frontend/build/
+
+# .NET backend
+PocketBackend/bin/
+PocketBackend/obj/
+
+# VS Code settings (optional)
+.vscode/
+
+# Logs
+*.log

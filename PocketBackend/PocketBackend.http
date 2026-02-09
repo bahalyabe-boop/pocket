@@ -1,0 +1,6 @@
+@PocketBackend_HostAddress = http://localhost:5265
+
+GET {{PocketBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
