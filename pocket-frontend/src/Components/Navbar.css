@@ -1,0 +1,131 @@
+.navbar {
+  height: 70px;
+  background: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo-box {
+  background: #1e90ff;
+  color: white;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.menu span {
+  margin-left: 25px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.menu-link {
+  text-decoration: none;   /* removes underline */
+  color: #333;             /* set your preferred text color */
+  margin: 0 12px;          /* adds spacing between links */
+  font-weight: normal;     /* reset weight if needed */
+}
+
+.menu-link:hover {
+  text-decoration: none;   /* prevent underline on hover */
+  color: #007bff;          /* optional hover color */
+}
+
+.menu-link.active {
+  font-weight: bold;       /* highlight active link */
+  text-decoration: none;   /* ensure active state also has no underline */
+}
+
+.menu-item {
+  position: relative; /* parent is now the anchor */
+  display: inline-block;
+  margin-left: 25px;
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;   /* directly below parent */
+  left: 0;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  z-index: 100; /* ensure it floats above other content */
+}
+
+.MSdropdown {
+  position: absolute;
+  top: 70px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.LPdropdown {
+  position: absolute;
+  top: 70px;
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo-img {
+  height: 45px;           /* consistent size */
+  margin-right: 12px;     /* spacing from text */
+  border-radius: 6px;     /* subtle rounded corners */
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* soft shadow for depth */
+}
+
+.logo-img:hover {
+  transform: scale(1.05);
+  transition: transform 0.2s ease-in-out;
+}
+
+.logo h3 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.logo small {
+  color: #666;
+}
+
+.logout-btn {
+  background-color: #007bff;   /* primary blue */
+  color: #fff;                 /* white text */
+  border: none;
+  border-radius: 6px;          /* smooth corners */
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;   /* smooth hover effect */
+}
+
+.logout-btn:hover {
+  background-color: #0056b3;   /* darker blue on hover */
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2); /* subtle shadow */
+  transform: translateY(-2px); /* slight lift */
+}
+
+.logout-btn:active {
+  transform: translateY(0);    /* reset when clicked */
+  box-shadow: none;
+}
